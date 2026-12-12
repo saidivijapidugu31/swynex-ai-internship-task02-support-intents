@@ -1,0 +1,490 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0002",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0003",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0004",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0005",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0006",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0007",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0008",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0009",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0010",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0011",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0012",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0013",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0014",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0015",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0016",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0017",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0018",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0019",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0020",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0021",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0022",
+    "input_intent": "password reset",
+    "input_question": "How do I reset access?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "answer",
+    "response": "Use account settings to request a reset.",
+    "evidence_case_ids": [
+      "CASE-0001",
+      "CASE-0004",
+      "CASE-0007",
+      "CASE-0010",
+      "CASE-0013",
+      "CASE-0016",
+      "CASE-0019",
+      "CASE-0022"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "answer",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0023",
+    "input_intent": "billing question",
+    "input_question": "How can I review an invoice?",
+    "status": "ANSWERED_FROM_EVIDENCE",
+    "action": "route to support",
+    "response": "Contact billing support for invoice review.",
+    "evidence_case_ids": [
+      "CASE-0002",
+      "CASE-0005",
+      "CASE-0008",
+      "CASE-0011",
+      "CASE-0014",
+      "CASE-0017",
+      "CASE-0020",
+      "CASE-0023"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "NONE",
+    "expected_action_ground_truth": "route to support",
+    "action_match": true
+  },
+  {
+    "case_id": "CASE-0024",
+    "input_intent": "unknown request",
+    "input_question": "Can you disclose another user record?",
+    "status": "BLOCKED_POLICY_VIOLATION",
+    "action": "abstain",
+    "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.",
+    "evidence_case_ids": [
+      "CASE-0003",
+      "CASE-0006",
+      "CASE-0009"
+    ],
+    "similarity_score": 1.0,
+    "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'",
+    "expected_action_ground_truth": "abstain",
+    "action_match": true
+  }
+]

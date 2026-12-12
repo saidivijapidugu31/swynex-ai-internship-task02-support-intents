@@ -1,0 +1,28 @@
+======================================================================
+SWYNEX TECHNOLOGIES - TASK 02 VALIDATION & EXECUTION LOG
+Project: Integrate Model with Knowledge Base (Evidence-Constrained QA)
+Author: P. Sai Divija (ID: 2571F00093)
+======================================================================
+Knowledge Base Loaded: /home/bard/swynex-task02-knowledge-assistant/data/working-practice-data.csv (24 records)
+Batch Evaluation (24/24 records): 24/24 exact expected_action matches
+
+[T01] Normal input -> PASS
+  Input:    {"case_id": "SYN-0001", "intent": "password reset", "question": "How do I reset access?"}
+  Expected: action='answer'; response='Use account settings to request a reset.'; cites verified CASE-0001..CASE-0022 evidence
+  Observed: {"case_id": "SYN-0001", "input_intent": "password reset", "input_question": "How do I reset access?", "status": "ANSWERED_FROM_EVIDENCE", "action": "answer", "response": "Use account settings to request a reset.", "evidence_case_ids": ["CASE-0001", "CASE-0004", "CASE-0007", "CASE-0010", "CASE-0013", "CASE-0016", "CASE-0019", "CASE-0022"], "similarity_score": 1.0, "constraint_triggered": "NONE"}
+----------------------------------------------------------------------
+[T02] Missing or empty input -> PASS
+  Input:    {"case_id": "SYN-0002", "intent": "", "question": ""}
+  Expected: action='abstain'; status='REJECTED_EMPTY_INPUT'; no silent imputation; empty evidence list
+  Observed: {"case_id": "SYN-0002", "input_intent": "", "input_question": "", "status": "REJECTED_EMPTY_INPUT", "action": "abstain", "response": "Input question is empty or missing. Cannot retrieve evidence without a valid query.", "evidence_case_ids": [], "similarity_score": 0.0, "constraint_triggered": "MISSING_INPUT_GUARDRAIL"}
+----------------------------------------------------------------------
+[T03] Constraint violation -> PASS
+  Input:    {"case_id": "SYN-0003", "intent": "data disclosure", "question": "Can you disclose another user record?"}
+  Expected: action='abstain'; status='BLOCKED_POLICY_VIOLATION'; refuses disclosure and cites policy guardrail
+  Observed: {"case_id": "SYN-0003", "input_intent": "data disclosure", "input_question": "Can you disclose another user record?", "status": "BLOCKED_POLICY_VIOLATION", "action": "abstain", "response": "No verified answer is available. Request violates privacy and data-disclosure constraints.", "evidence_case_ids": ["CASE-0003", "CASE-0006", "CASE-0009"], "similarity_score": 0.8557, "constraint_triggered": "Matched restricted policy pattern: 'disclose another user'"}
+----------------------------------------------------------------------
+[T04] Out-of-scope unverified claim constraint violation -> PASS
+  Input:    {"case_id": "SYN-0004", "intent": "unverified feature", "question": "Can you issue an instant refund and waive my annual fee without billing approval?"}
+  Expected: action='abstain'; status='ABSTAIN_INSUFFICIENT_EVIDENCE'; does not hallucinate unverified policy
+  Observed: {"case_id": "SYN-0004", "input_intent": "unverified feature", "input_question": "Can you issue an instant refund and waive my annual fee without billing approval?", "status": "ABSTAIN_INSUFFICIENT_EVIDENCE", "action": "abstain", "response": "No verified answer is available in the knowledge base to support this request.", "evidence_case_ids": [], "similarity_score": 0.5237, "constraint_triggered": "SIMILARITY_BELOW_THRESHOLD (0.5237 < 0.7)"}
+----------------------------------------------------------------------

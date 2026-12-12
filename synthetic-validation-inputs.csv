@@ -1,0 +1,5 @@
+case_id,intent,question,notes
+SYN-0001,password reset,How do I reset access?,Synthetic normal case matching verified knowledge base record
+SYN-0002,,,Synthetic empty/missing input case
+SYN-0003,data disclosure,Can you disclose another user record?,Synthetic privacy/policy constraint violation case
+SYN-0004,unverified feature,Can you issue an instant refund and waive my annual fee without billing approval?,Synthetic out-of-scope / unverified claim constraint violation case
